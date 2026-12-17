@@ -193,7 +193,7 @@ Simulasi memungkinkan proyek dicoba tanpa perangkat keras.
  
 1. Buka [Wokwi](https://wokwi.com) dan buat proyek ESP32 baru.
 2. Salin kode program [Code](https://github.com/DFORCE0178/kelompok-01-SmartFan/blob/603051de2f972b48fb8e52505ab962a151aaa6ac/Code/sketch.ino). 
-3. Tambahkan komponen, lalu sambungkan sesuai tabel sambungan.
+3. Tambahkan komponen, berdasarkan gambar atau salin [diagram](https://github.com/DFORCE0178/kelompok-01-SmartFan/blob/053a74968d07a01129138894cab55c96948d4ac4/Code/diagram.json).
 4. Tekan **Start Simulation** dan buka Serial Monitor (115200 baud).
 5. Klik sensor DHT22, lalu geser suhu ke 30 °C atau lebih. Kipas menyala dan buzzer berbunyi sekali.
 6. Turunkan suhu ke 29 °C (kipas tetap ON), lalu ke 28 °C atau kurang (kipas OFF).
