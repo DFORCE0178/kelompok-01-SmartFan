@@ -46,6 +46,7 @@ kelompok-01-SmartFan/
 ├── Image/
 └── video/TAUTAN-VIDEO.md
 ```
+![GambarRangkaianReal](https://github.com/DFORCE0178/kelompok-01-SmartFan/blob/54b01b78047c7f3c3f219430265fb3620ca137dd/image/Rangkaian%20Real.jpeg)
 ## Cara Kerja Singkat
  
 1. **Task Sensor** membaca suhu dan kelembapan setiap 2 detik.
