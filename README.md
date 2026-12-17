@@ -182,6 +182,10 @@ Perintah: auto | on | off | mute
 ```
  
 dan layar OLED menampilkan `SMART FAN`, mode, suhu, kelembapan, serta status kipas.
+
+## Gambar Rangkaian
+
+![Gambar rangkaian Smart Fan](https://github.com/DFORCE0178/kelompok-01-SmartFan/blob/56eb8983b49ac1ee5004a31954021096e768778c/image/Rangkaian%20Wokwi.jpeg)
  
 ## Menjalankan di Wokwi (Tanpa Alat Fisik)
  
@@ -247,11 +251,6 @@ Perintah lain akan dibalas dengan petunjuk `Gunakan: auto/on/off/mute`.
 ## Video Demo
  
 [[Tonton video demo di sini]](https://drive.google.com/drive/u/3/folders/15e4dIY3slHbN1LmzzVSJe5YdDbQ8rzxO)
-
-## Gambar Rangkaian
-
-![Gambar rangkaian Smart Fan](https://github.com/DFORCE0178/kelompok-01-SmartFan/blob/56eb8983b49ac1ee5004a31954021096e768778c/image/Rangkaian%20Wokwi.jpeg)
-
 
 ## Status Fitur
  
