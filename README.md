@@ -187,12 +187,13 @@ dan layar OLED menampilkan `SMART FAN`, mode, suhu, kelembapan, serta status kip
  
 Simulasi memungkinkan proyek dicoba tanpa perangkat keras.
  
-1. Pasang ekstensi **Wokwi Simulator** di VS Code.
-2. Aktifkan lisensi: tekan `Ctrl+Shift+P`, jalankan **Wokwi: Request a New License**, lalu ikuti petunjuk di browser (akun Wokwi gratis sudah cukup).
-3. **Build firmware terlebih dahulu** dengan `pio run`. Simulator membaca file `.pio/build/esp32dev/firmware.bin` dan `firmware.elf` seperti yang tertulis di `wokwi.toml`.
-4. Tekan `Ctrl+Shift+P`, jalankan **Wokwi: Start Simulator**. Rangkaian dari `diagram.json` akan terbuka dan program berjalan.
-5. Untuk mengubah suhu, klik sensor DHT di simulator lalu geser slider **Temperature**.
-6. Untuk mengirim perintah, ketik di **Serial Monitor** Wokwi lalu tekan Enter.
+1. Buka [Wokwi](https://wokwi.com) dan buat proyek ESP32 baru.
+2. Salin kode program [Code]().
+3. Tambahkan library **DHT sensor library** dan **LiquidCrystal I2C** lewat Library Manager.
+4. Tambahkan komponen, lalu sambungkan sesuai tabel sambungan.
+5. Tekan **Start Simulation** dan buka Serial Monitor (115200 baud).
+6. Klik sensor DHT22, lalu geser suhu ke 30 °C atau lebih. Kipas menyala dan buzzer berbunyi sekali.
+7. Turunkan suhu ke 29 °C (kipas tetap ON), lalu ke 28 °C atau kurang (kipas OFF).
  
 Penyesuaian khusus simulasi:
 - **Relay:** modul relay Wokwi aktif saat pin `IN` HIGH. Ubah `#define RELAY_ACTIVE_LOW true` menjadi `false` di `src/main.cpp` saat simulasi. Kembalikan ke `true` jika relay fisik Anda bersifat active-low (relay menyala saat `IN` LOW).
@@ -251,15 +252,6 @@ Perintah lain akan dibalas dengan petunjuk `Gunakan: auto/on/off/mute`.
 
 ![Gambar rangkaian Smart Fan](https://github.com/DFORCE0178/kelompok-01-SmartFan/blob/56eb8983b49ac1ee5004a31954021096e768778c/image/Rangkaian%20Wokwi.jpeg)
 
-## Cara Menjalankan
-
-1. Buka [Wokwi](https://wokwi.com) dan buat proyek ESP32 baru.
-2. Salin kode program [Code](https://github.com/DFORCE0178/kelompok-01-Sistem-Kontrol-Kipas-Pendingin-Berbasis-ESP32-dan-DHT22/tree/391b8dbc0d83f471628a26bd74eabf94b8c189dd/Code).
-3. Tambahkan library **DHT sensor library** dan **LiquidCrystal I2C** lewat Library Manager.
-4. Tambahkan komponen, lalu sambungkan sesuai tabel sambungan.
-5. Tekan **Start Simulation** dan buka Serial Monitor (115200 baud).
-6. Klik sensor DHT22, lalu geser suhu ke 30 °C atau lebih. Kipas menyala dan buzzer berbunyi sekali.
-7. Turunkan suhu ke 29 °C (kipas tetap ON), lalu ke 28 °C atau kurang (kipas OFF).
 
 ## Status Fitur
  
