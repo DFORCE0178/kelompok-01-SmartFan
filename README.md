@@ -92,7 +92,7 @@ Jika sensor tidak memberi data baru selama lebih dari 5 detik, data dianggap tid
 
 ## Gambar Rangkaian
 
-![Gambar rangkaian Smart Fan](image/rangkaian.png)
+![Gambar rangkaian Smart Fan](image/Rangkaian Wokwi.jpeg)
 
 ## Cara Menjalankan
 
