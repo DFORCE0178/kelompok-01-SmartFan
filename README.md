@@ -192,12 +192,11 @@ dan layar OLED menampilkan `SMART FAN`, mode, suhu, kelembapan, serta status kip
 Simulasi memungkinkan proyek dicoba tanpa perangkat keras.
  
 1. Buka [Wokwi](https://wokwi.com) dan buat proyek ESP32 baru.
-2. Salin kode program [Code]().
-3. Tambahkan library **DHT sensor library** dan **LiquidCrystal I2C** lewat Library Manager.
-4. Tambahkan komponen, lalu sambungkan sesuai tabel sambungan.
-5. Tekan **Start Simulation** dan buka Serial Monitor (115200 baud).
-6. Klik sensor DHT22, lalu geser suhu ke 30 °C atau lebih. Kipas menyala dan buzzer berbunyi sekali.
-7. Turunkan suhu ke 29 °C (kipas tetap ON), lalu ke 28 °C atau kurang (kipas OFF).
+2. Salin kode program [Code](https://github.com/DFORCE0178/kelompok-01-SmartFan/blob/603051de2f972b48fb8e52505ab962a151aaa6ac/Code/sketch.ino). 
+3. Tambahkan komponen, lalu sambungkan sesuai tabel sambungan.
+4. Tekan **Start Simulation** dan buka Serial Monitor (115200 baud).
+5. Klik sensor DHT22, lalu geser suhu ke 30 °C atau lebih. Kipas menyala dan buzzer berbunyi sekali.
+6. Turunkan suhu ke 29 °C (kipas tetap ON), lalu ke 28 °C atau kurang (kipas OFF).
  
 Penyesuaian khusus simulasi:
 - **Relay:** modul relay Wokwi aktif saat pin `IN` HIGH. Ubah `#define RELAY_ACTIVE_LOW true` menjadi `false` di `src/main.cpp` saat simulasi. Kembalikan ke `true` jika relay fisik Anda bersifat active-low (relay menyala saat `IN` LOW).
