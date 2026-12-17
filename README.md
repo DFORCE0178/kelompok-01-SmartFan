@@ -4,7 +4,7 @@
  
 Proyek ini adalah sistem kontrol kipas pendingin otomatis berbasis ESP32. Sensor DHT mengukur suhu dan kelembapan secara berkala, lalu ESP32 menyalakan kipas lewat modul relay saat suhu melewati batas atas dan mematikannya saat suhu turun ke batas bawah (histeresis). Jika suhu terlalu tinggi atau sensor gagal terbaca, sistem mengaktifkan alarm berupa LED berkedip dan buzzer. Data dan status ditampilkan pada layar OLED SSD1306, dan sistem dapat dikendalikan lewat Serial Monitor (mode otomatis, kipas manual ON/OFF, dan mute alarm). Firmware disusun dengan FreeRTOS: task sensor, kontrol, alarm, tampilan,
 
-1. [Anggota Kelompok dan Peran](#anggota-kelompok)
+1. [Anggota Kelompok dan Peran](#anggota-kelompok-01)
 2. [Struktur Repositori](#struktur-repositori)
 3. [Cara Kerja Singkat](#cara-kerja-singkat)
 4. [Kebutuhan Perangkat Keras](#kebutuhan-perangkat-keras)
